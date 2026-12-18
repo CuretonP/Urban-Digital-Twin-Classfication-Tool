@@ -32,8 +32,10 @@ Read more: *Geodesign, Urban Digital Twins, and Futures* (Routledge).
 
 ## Install the plugin
 
-Zip the `wordpress-plugin` folder as `geodesign-udt-dashboards.zip` (or download it from Releases),
+Download [`release/geodesign-udt-dashboards.zip`](release/geodesign-udt-dashboards.zip)
+(or zip the `wordpress-plugin` folder yourself, naming the folder inside the zip `geodesign-udt-dashboards`),
 then in WordPress: **Plugins > Add New Plugin > Upload Plugin**, install and activate.
+Manage it under **Geodesign Dashboards** in the admin menu.
 See `wordpress-plugin/readme.txt` for details.
 
 ## Rebuild a dashboard from a register
